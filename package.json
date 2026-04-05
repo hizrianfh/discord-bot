@@ -1,0 +1,33 @@
+{
+  "name": "discord-toxic-id-coder-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord /ask bot with toxic Indonesian Dota-style coding persona",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "rm -rf dist && tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "register:commands": "tsx src/scripts/registerCommands.ts",
+    "test": "vitest run"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3",
+      "esbuild"
+    ]
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.6.1",
+    "openai": "^6.6.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.7.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
