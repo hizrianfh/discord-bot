@@ -49,6 +49,7 @@ Copy `.env.example` to `.env` and fill values.
 | `AI_BASE_URL` | Yes | OpenAI-compatible base URL (example: `https://api.openai.com/v1`) |
 | `AI_API_KEY` | Yes | API key for your model provider |
 | `AI_MODEL` | Yes | Model name sent to chat completions |
+| `AI_TIMEOUT_MS` | No | Timeout for each model request in milliseconds (default `120000`) |
 | `DB_PATH` | Yes | SQLite file path (example: `./bot.sqlite`) |
 | `RATE_LIMIT_PER_MIN` | No | Per-user request limit per minute (default `5`) |
 | `CHANNEL_CONTEXT_MESSAGES` | No | Number of latest channel messages to include (0-100, default `20`) |

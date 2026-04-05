@@ -11,6 +11,7 @@ const runtimeSchema = z.object({
   AI_BASE_URL: z.string().url(),
   AI_API_KEY: z.string().min(1),
   AI_MODEL: z.string().min(1),
+  AI_TIMEOUT_MS: z.coerce.number().int().positive().default(120000),
   DB_PATH: z.string().min(1),
   RATE_LIMIT_PER_MIN: z.coerce.number().int().positive().default(5),
   CHANNEL_CONTEXT_MESSAGES: z.coerce.number().int().min(0).max(100).default(20)

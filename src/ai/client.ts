@@ -10,7 +10,7 @@ export function createOpenAIAskModel(input: {
   const client = new OpenAI({
     apiKey: input.apiKey,
     baseURL: input.baseURL,
-    timeout: input.timeoutMs ?? 30_000
+    timeout: input.timeoutMs ?? 120_000
   });
 
   return async ({ messages }) => {

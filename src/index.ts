@@ -13,7 +13,8 @@ async function main(): Promise<void> {
   const askModel = createOpenAIAskModel({
     baseURL: config.AI_BASE_URL,
     apiKey: config.AI_API_KEY,
-    model: config.AI_MODEL
+    model: config.AI_MODEL,
+    timeoutMs: config.AI_TIMEOUT_MS
   });
 
   const processor = createAskProcessor({
